@@ -2,6 +2,7 @@
 import { computed, ref } from 'vue'
 import { useRouter } from 'vue-router'
 import { useAuthStore } from '@/stores/auth'
+import { nameInitials } from '@/utils/format'
 
 const auth = useAuthStore()
 const router = useRouter()
@@ -19,9 +20,7 @@ const items = computed(() =>
       ],
 )
 
-const initials = computed(() =>
-  (auth.user?.fullName ?? '').split(' ').map((p) => p[0]).slice(0, 2).join('').toUpperCase(),
-)
+const initials = computed(() => nameInitials(auth.user?.fullName))
 
 function logout() {
   auth.logout()

@@ -2,6 +2,7 @@
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { useAuthStore } from '@/stores/auth'
+import { nameInitials } from '@/utils/format'
 
 const auth = useAuthStore()
 const route = useRoute()
@@ -25,9 +26,7 @@ const links = computed(() => {
   return base
 })
 
-const initials = computed(() =>
-  (auth.user?.fullName ?? '').split(' ').map((p) => p[0]).slice(0, 2).join('').toUpperCase(),
-)
+const initials = computed(() => nameInitials(auth.user?.fullName))
 
 const onScroll = () => (scrolled.value = window.scrollY > 40)
 onMounted(() => window.addEventListener('scroll', onScroll, { passive: true }))
