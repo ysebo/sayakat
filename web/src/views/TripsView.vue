@@ -1,16 +1,12 @@
 <script setup>
 import { onMounted, ref } from 'vue'
+import StatusBadge from '@/components/StatusBadge.vue'
 import { planApi } from '@/api'
 import { DAY_COLORS, category, date, duration, som } from '@/utils/format'
 
 const plans = ref(null)
 onMounted(async () => (plans.value = await planApi.mine()))
 
-const STATUS = {
-  SOLVING: ['Planning', 'bg-sky-50 text-sky-700'],
-  SOLVED: ['Ready', 'bg-teal-50 text-teal-700'],
-  FAILED: ['Failed', 'bg-rose-50 text-rose-700'],
-}
 const places = (p) => p.itinerary.reduce((n, d) => n + d.stops.length, 0)
 </script>
 
@@ -44,7 +40,7 @@ const places = (p) => p.itinerary.reduce((n, d) => n + d.stops.length, 0)
         class="group flex flex-col rounded-2xl border border-stone-200 bg-white p-5 transition hover:border-stone-300 hover:shadow-lg hover:shadow-stone-200/60"
       >
         <div class="flex items-center justify-between">
-          <span :class="['rounded-full px-2.5 py-1 text-xs font-medium', STATUS[p.status][1]]">{{ STATUS[p.status][0] }}</span>
+          <StatusBadge :status="p.status" />
           <span class="text-xs text-stone-400">{{ p.algorithm === 'TIMEFOLD' ? 'Optimised' : 'Greedy' }}</span>
         </div>
         <h2 class="mt-5 text-xl font-medium">{{ p.days }} days from {{ p.start.name }}</h2>

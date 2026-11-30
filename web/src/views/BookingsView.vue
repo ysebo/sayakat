@@ -2,6 +2,7 @@
 import { onMounted, ref } from 'vue'
 import { useConfirm } from 'primevue/useconfirm'
 import { useToast } from 'primevue/usetoast'
+import StatusBadge from '@/components/StatusBadge.vue'
 import { bookingApi } from '@/api'
 import { errorMessage } from '@/api/http'
 import { SERVICE_TYPES, date } from '@/utils/format'
@@ -9,13 +10,6 @@ import { SERVICE_TYPES, date } from '@/utils/format'
 const bookings = ref(null)
 const confirm = useConfirm()
 const toast = useToast()
-
-const STATUS = {
-  PENDING: 'bg-amber-50 text-amber-700',
-  CONFIRMED: 'bg-teal-50 text-teal-700',
-  REJECTED: 'bg-rose-50 text-rose-700',
-  CANCELLED: 'bg-stone-100 text-stone-500',
-}
 
 const load = async () => (bookings.value = await bookingApi.mine())
 onMounted(load)
@@ -64,7 +58,7 @@ function cancel(b) {
                       class="text-stone-400 hover:text-ink" v-tooltip.top="'Open trip'" aria-label="Open trip">
             <i class="pi pi-map" />
           </RouterLink>
-          <span :class="['rounded-full px-2.5 py-1 text-xs font-medium', STATUS[b.status]]">{{ b.status.toLowerCase() }}</span>
+          <StatusBadge :status="b.status" />
           <button v-if="b.status === 'PENDING' || b.status === 'CONFIRMED'"
                   class="text-sm text-stone-500 hover:text-rose-600" @click="cancel(b)">Cancel</button>
         </div>
