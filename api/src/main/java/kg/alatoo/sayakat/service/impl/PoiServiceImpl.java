@@ -64,6 +64,7 @@ public class PoiServiceImpl implements PoiService {
     @Transactional
     public void delete(Long id) {
         poiRepository.delete(find(id));
+        poiRepository.flush();
     }
 
     private Poi find(Long id) {
