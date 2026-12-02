@@ -38,7 +38,7 @@ public class DatasetServiceImpl implements DatasetService {
     @Override
     @Transactional
     public int importPois() {
-        List<String[]> rows = read("data/pois.csv", 16);
+        List<String[]> rows = read("data/pois.csv", 17);
         for (String[] r : rows) {
             Poi poi = poiRepository.findByExternalId(r[0]).orElseGet(Poi::new);
             poi.setExternalId(r[0]);
@@ -55,7 +55,8 @@ public class DatasetServiceImpl implements DatasetService {
             poi.setSeasonTo(Short.parseShort(r[12]));
             poi.setPopularity(Short.parseShort(r[13]));
             poi.setSource(r[14]);
-            poi.setDescription(r[15]);
+            poi.setImageUrl(r[15].isBlank() ? null : r[15]);
+            poi.setDescription(r[16]);
             poiRepository.save(poi);
         }
         return rows.size();
