@@ -56,4 +56,4 @@ node ../docs/evaluation/build-report.mjs
 
 See [docs/evaluation](docs/evaluation/README.md) for the method and results.
 
-For real road travel times, see [infra/osrm](infra/osrm/README.md).
+For real road travel times, see [infra/osrm](infra/osrm/README.md). The dataset pipeline is described in [dataset](dataset/README.md).
