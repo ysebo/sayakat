@@ -1,0 +1,890 @@
+{
+ "Q2346429": {
+  "labelEn": "Kyzylart Pass",
+  "labelRu": "Кызыл-Арт",
+  "description": "mountain pass between Kyrgyzstan and Tajikistan",
+  "image": "WillkommenInGornoBadachschan.JPG",
+  "elevation": 4250,
+  "sitelinks": 19
+ },
+ "Q15820405": {
+  "labelEn": "Irkeshtam Pass",
+  "labelRu": null,
+  "description": "Mountain Pass in Kyrgyzstan",
+  "image": "Irkeshtam Village.jpg",
+  "elevation": 3005,
+  "sitelinks": 4
+ },
+ "Q495589": {
+  "labelEn": "Taldyk Pass",
+  "labelRu": "Талдык",
+  "description": "mountain pass",
+  "image": "Taldyk pass (3600 m).jpg",
+  "elevation": 3615,
+  "sitelinks": 14
+ },
+ "Q2621561": {
+  "labelEn": "Saymaluu-Tash State Nature Park",
+  "labelRu": "Саймалуу Таш",
+  "description": "Rock engravings site in Kyrgyzstan",
+  "image": "Saimaluu Tash.jpg",
+  "elevation": 3200,
+  "sitelinks": 17
+ },
+ "Q27354699": {
+  "labelEn": "Sarybulaq pass",
+  "labelRu": "перевал Сарыбулак",
+  "description": "The Kungey Alatau pass on the border of Kazakhstan and Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 1
+ },
+ "Q28231332": {
+  "labelEn": "Seok Pass",
+  "labelRu": "перевал Соёк",
+  "description": "mountain pass in Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 2
+ },
+ "Q12576886": {
+  "labelEn": "Qumbel pass",
+  "labelRu": "перевал Кумбель",
+  "description": "A pass in the western part of the Trans-Ili Alatau ridge, Kazakhstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 2
+ },
+ "Q12528522": {
+  "labelEn": "Almaty pass",
+  "labelRu": "Перевал Алматы",
+  "description": "Mountain pass in Trans-Ili Alatau mountain range, Kazakhstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 2
+ },
+ "Q328272": {
+  "labelEn": "T-54/55",
+  "labelRu": "Т-55",
+  "description": "Soviet main battle tank",
+  "image": "T-55 4.jpg",
+  "elevation": null,
+  "sitelinks": 61
+ },
+ "Q5289471": {
+  "labelEn": "Dolon Pass",
+  "labelRu": "перевал Долон",
+  "description": "Mountain pass in Kyrgyzstan",
+  "image": "Dolon pass.jpg",
+  "elevation": 3028,
+  "sitelinks": 7
+ },
+ "Q16654433": {
+  "labelEn": null,
+  "labelRu": "Зоологический музей Биолого-почвенного института НАН Киргизии",
+  "description": null,
+  "image": "Зоологический музей Биолого-почвенного института НАН Киргизии.jpg",
+  "elevation": null,
+  "sitelinks": 1
+ },
+ "Q112004066": {
+  "labelEn": "Ussr Hostel",
+  "labelRu": null,
+  "description": "hotel in Bishkek, Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 0
+ },
+ "Q15851651": {
+  "labelEn": null,
+  "labelRu": null,
+  "description": null,
+  "image": null,
+  "elevation": 2389,
+  "sitelinks": 3
+ },
+ "Q112004075": {
+  "labelEn": "Club-Hotel Flagman",
+  "labelRu": null,
+  "description": "hotel in Bishkek, Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 0
+ },
+ "Q65038131": {
+  "labelEn": null,
+  "labelRu": "Международный альпинистский лагерь «Памир»",
+  "description": null,
+  "image": "MAL 85.jpg",
+  "elevation": null,
+  "sitelinks": 2
+ },
+ "Q6360000": {
+  "labelEn": "Kan-i-Gut cave",
+  "labelRu": "Пещера Кан-и-Гут",
+  "description": "cave in Batken District, Batken Region, Kyrgyzstan",
+  "image": "Пещера Кани-Гут 01.jpg",
+  "elevation": null,
+  "sitelinks": 9
+ },
+ "Q4515978": {
+  "labelEn": "Chil-Ustun",
+  "labelRu": "Чиль Устун",
+  "description": "cave in Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 7
+ },
+ "Q27208397": {
+  "labelEn": "Tegirmenti pass",
+  "labelRu": "перевал Тегирменти",
+  "description": "Mountain pass in Trans-Ili Alatau mountain range, Kazakhstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 1
+ },
+ "Q13171824": {
+  "labelEn": null,
+  "labelRu": null,
+  "description": null,
+  "image": null,
+  "elevation": null,
+  "sitelinks": 1
+ },
+ "Q2119862": {
+  "labelEn": "Lake Sary-Chelek",
+  "labelRu": "Сары-Челек",
+  "description": "lake in Kyrgyzstan",
+  "image": "Sary Chelek and bird.jpg",
+  "elevation": 1873,
+  "sitelinks": 19
+ },
+ "Q5297637": {
+  "labelEn": "Dordoy Bazaar",
+  "labelRu": "Дордой",
+  "description": "bazaar in Bishkek",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 9
+ },
+ "Q2026772": {
+  "labelEn": "Ala-Kul",
+  "labelRu": "Ала-Куль",
+  "description": "mountain lake in Kyrgyzstan",
+  "image": "Ala-Köl.jpg",
+  "elevation": 3560,
+  "sitelinks": 19
+ },
+ "Q3652757": {
+  "labelEn": "Lake Merzbacher",
+  "labelRu": "Озеро Мёрцбахера",
+  "description": "lake in Kyrgyzstan",
+  "image": "Lake Merzbacher from the ISS.jpg",
+  "elevation": null,
+  "sitelinks": 12
+ },
+ "Q4191493": {
+  "labelEn": "Piryakhi Zarafshon",
+  "labelRu": "Зеравшанский ледник",
+  "description": null,
+  "image": null,
+  "elevation": null,
+  "sitelinks": 5
+ },
+ "Q4221185": {
+  "labelEn": "Kyrgyz State Historical Museum",
+  "labelRu": "Киргизский государственный исторический музей",
+  "description": "museum in Bishkek, Kyrgyzstan",
+  "image": "Bishkek P9170507 014 (40103613941).jpg",
+  "elevation": null,
+  "sitelinks": 10
+ },
+ "Q111402854": {
+  "labelEn": "Hyatt Regency Bishkek",
+  "labelRu": null,
+  "description": "hotel in Bishkek, Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 0
+ },
+ "Q84737699": {
+  "labelEn": "M. V. Frunze Museum",
+  "labelRu": "Кыргызский государственный мемориальный дом-музей М. В. Фрунзе",
+  "description": "memorial Museum in Bishkek, Kyrgyzstan",
+  "image": "Бишкек. Дом-музей М. В. Фрунзе.jpg",
+  "elevation": null,
+  "sitelinks": 4
+ },
+ "Q111862491": {
+  "labelEn": "Smart Hotel Bishkek",
+  "labelRu": null,
+  "description": "hotel in Bishkek, Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 0
+ },
+ "Q2512688": {
+  "labelEn": "Koshoy Korgon",
+  "labelRu": "Кошой-Коргон",
+  "description": null,
+  "image": "Qoshoy Qorgon from NW.jpg",
+  "elevation": null,
+  "sitelinks": 6
+ },
+ "Q31445794": {
+  "labelEn": "Tokmok reserve",
+  "labelRu": "Токмакский заказник",
+  "description": "nature reserve in Chuy Region, Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 1
+ },
+ "Q852032": {
+  "labelEn": "Burana Tower",
+  "labelRu": "Башня Бурана",
+  "description": "minaret",
+  "image": "Burana Tower, Kyrgyzstan.jpg",
+  "elevation": 940,
+  "sitelinks": 39
+ },
+ "Q1764282": {
+  "labelEn": "Balasagun",
+  "labelRu": "Баласагун",
+  "description": "ancient Sogdian city in modern-day Kyrgyzstan",
+  "image": "Balasagun ruins.jpg",
+  "elevation": null,
+  "sitelinks": 34
+ },
+ "Q25577592": {
+  "labelEn": "Kol-tor",
+  "labelRu": "Озеро Кольтор",
+  "description": "lake in Kyrgyzstan",
+  "image": null,
+  "elevation": 2730,
+  "sitelinks": 2
+ },
+ "Q4126235": {
+  "labelEn": "Church of the Resurrection of Christ",
+  "labelRu": "Воскресенский собор (Бишкек)",
+  "description": null,
+  "image": "Katedrální kostel svatého Vzkříšení, Biškek.jpg",
+  "elevation": null,
+  "sitelinks": 4
+ },
+ "Q111123184": {
+  "labelEn": "Tunduk Hostel",
+  "labelRu": null,
+  "description": "hostel in Bishkek",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 0
+ },
+ "Q25577596": {
+  "labelEn": "Kol-Tor Glacier",
+  "labelRu": null,
+  "description": "glacier in Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 1
+ },
+ "Q25584219": {
+  "labelEn": "Ökürgön-Köl",
+  "labelRu": "Экургенкёль",
+  "description": "lake in Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 4
+ },
+ "Q96379735": {
+  "labelEn": "Gorodetsky Glacier",
+  "labelRu": "Ледник Городецкого",
+  "description": "Glacier in Trans-Ili Alatau, Kazakhstan",
+  "image": "Rockglacier 'Gorodetsky'.jpg",
+  "elevation": null,
+  "sitelinks": 3
+ },
+ "Q4159962": {
+  "labelEn": null,
+  "labelRu": "Джасыл-Кель",
+  "description": "lake in Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 2
+ },
+ "Q1973845": {
+  "labelEn": "Tash Rabat",
+  "labelRu": "Таш-Рабат",
+  "description": "Archaeological site in Kyrgyzstan",
+  "image": "Tash Rabat in mountains.jpg",
+  "elevation": 3500,
+  "sitelinks": 20
+ },
+ "Q12823048": {
+  "labelEn": "Karakol Dungan Mosque",
+  "labelRu": "Дунганская мечеть (Каракол)",
+  "description": null,
+  "image": "Tower of Karakol Dungan Mosque.jpg",
+  "elevation": null,
+  "sitelinks": 7
+ },
+ "Q20484832": {
+  "labelEn": null,
+  "labelRu": null,
+  "description": null,
+  "image": null,
+  "elevation": null,
+  "sitelinks": 1
+ },
+ "Q4246465": {
+  "labelEn": "Kulun Lake",
+  "labelRu": "Кулун",
+  "description": "lake in Kyrgyzstan",
+  "image": null,
+  "elevation": 2856,
+  "sitelinks": 12
+ },
+ "Q96394127": {
+  "labelEn": "Aygül-Taş mountain",
+  "labelRu": "Гора Айгуль-Таш",
+  "description": "botanical reserve in Kyrgyzstan",
+  "image": "Гора Айгул.jpg",
+  "elevation": null,
+  "sitelinks": 3
+ },
+ "Q27350779": {
+  "labelEn": "Chyornyj glacier",
+  "labelRu": "Ледник Черный",
+  "description": "glacier in Kazakhstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 1
+ },
+ "Q7105044": {
+  "labelEn": "Orto-Tokoy Reservoir",
+  "labelRu": "Орто-Токойское водохранилище",
+  "description": "reservoir in Kyrgyzstan",
+  "image": "Orto-Tokoy Reservoir.JPG",
+  "elevation": 1750,
+  "sitelinks": 10
+ },
+ "Q2498907": {
+  "labelEn": "Manas Ordo",
+  "labelRu": "Манас Ордо",
+  "description": "mausoleum in northwest Kyrgyzstan, believed to be of Manas",
+  "image": "Manas Mausoleum 2024.jpg",
+  "elevation": null,
+  "sitelinks": 12
+ },
+ "Q413452": {
+  "labelEn": "Suyab",
+  "labelRu": "Суяб",
+  "description": "ancient Silk Road city",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 29
+ },
+ "Q20621842": {
+  "labelEn": null,
+  "labelRu": null,
+  "description": null,
+  "image": null,
+  "elevation": null,
+  "sitelinks": 1
+ },
+ "Q4700024": {
+  "labelEn": "Ak-Suu Complex Sanctuary",
+  "labelRu": "Ак-Сууский комплексный заказник",
+  "description": "sanctuary in Moskva District, Chuy Region, Kyrgyzstan",
+  "image": "Ak Suu Gorge, Chuy region, Kyrgyzstan.jpg",
+  "elevation": null,
+  "sitelinks": 4
+ },
+ "Q21194939": {
+  "labelEn": "Razan-Say Botanical Sanctuary",
+  "labelRu": "Рязан-Сайский ботанический заказник",
+  "description": null,
+  "image": null,
+  "elevation": null,
+  "sitelinks": 1
+ },
+ "Q97354959": {
+  "labelEn": "Kyrgyz-Ata State Nature Park",
+  "labelRu": "Государственный природный парк «Кыргыз-Ата»",
+  "description": "national park in Kyrgyzstan",
+  "image": "Kyrgyz-ata.jpg",
+  "elevation": null,
+  "sitelinks": 4
+ },
+ "Q20625951": {
+  "labelEn": "Dzhardy-Kaindin Wildlife Sanctuary",
+  "labelRu": "Зоологический заказник «Жарды-Каинды»",
+  "description": null,
+  "image": null,
+  "elevation": null,
+  "sitelinks": 2
+ },
+ "Q7701364": {
+  "labelEn": "Teploklyuchenka Sanctuary",
+  "labelRu": "Теплоключенский зоологический заказник",
+  "description": "protected area in Kyrgyzstan",
+  "image": "Терскей Ала-Тоо 2.jpg",
+  "elevation": null,
+  "sitelinks": 3
+ },
+ "Q5319679": {
+  "labelEn": "Dzhety-Oguz Wildlife Sanctuary",
+  "labelRu": "Джети-Огузский зоологический заказник",
+  "description": "protected area in Issyk-Kul Region, Kyrgyzstan",
+  "image": "Mountains around Jeti Oguz.jpg",
+  "elevation": null,
+  "sitelinks": 4
+ },
+ "Q6387201": {
+  "labelEn": "Ken-Suu Game Sanctuary",
+  "labelRu": "Кен-Суйский зоологический заказник",
+  "description": "protected area in Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 1
+ },
+ "Q7861894": {
+  "labelEn": "Tüp Sanctuary",
+  "labelRu": "Тюпский зоологический заказник",
+  "description": null,
+  "image": null,
+  "elevation": null,
+  "sitelinks": 3
+ },
+ "Q5285293": {
+  "labelEn": "Djergalchak Sanctuary",
+  "labelRu": "Жаргылчакский зоологический заказник",
+  "description": "sanctuary in Jeti-Oguz District, Issyk-Kul Region, Kyrgyzstan",
+  "image": "Заказник Чон-Жаргылчак 1.jpg",
+  "elevation": null,
+  "sitelinks": 2
+ },
+ "Q5118517": {
+  "labelEn": "Chychkan Wildlife Sanctuary",
+  "labelRu": "Чичканский зоологический заказник",
+  "description": "protected area in Kyrgyzstan",
+  "image": "Talas, Kyrgyzstan - panoramio (1).jpg",
+  "elevation": null,
+  "sitelinks": 3
+ },
+ "Q4700516": {
+  "labelEn": "Akbuura Sanctuary",
+  "labelRu": "Заказник «Ак-Буура»",
+  "description": null,
+  "image": "Ак-Буура (ущелье Данги, лошади).jpg",
+  "elevation": null,
+  "sitelinks": 3
+ },
+ "Q5118601": {
+  "labelEn": "Chyrandy Botanical Sanctuary",
+  "labelRu": "Чырандынский ботанический заказник",
+  "description": "protected area in Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 1
+ },
+ "Q10972277": {
+  "labelEn": "Jazy Sanctuary",
+  "labelRu": "Заказник «Жазы»",
+  "description": null,
+  "image": null,
+  "elevation": null,
+  "sitelinks": 1
+ },
+ "Q25577353": {
+  "labelEn": "Jeltiybes Botanical Sanctuary",
+  "labelRu": "Ботанический заказник «Жел-Тийбес»",
+  "description": null,
+  "image": null,
+  "elevation": null,
+  "sitelinks": 2
+ },
+ "Q5070926": {
+  "labelEn": "Chandalash Wildlife Sanctuary",
+  "labelRu": "Сандалашский зоологический заказник",
+  "description": "sanctuary in Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 2
+ },
+ "Q25580307": {
+  "labelEn": null,
+  "labelRu": null,
+  "description": null,
+  "image": null,
+  "elevation": null,
+  "sitelinks": 1
+ },
+ "Q6424888": {
+  "labelEn": "Kochkor Sanctuary",
+  "labelRu": "Кочкорский зоологический заказник",
+  "description": null,
+  "image": null,
+  "elevation": null,
+  "sitelinks": 1
+ },
+ "Q31445790": {
+  "labelEn": "Semiz-Bel sanctuary",
+  "labelRu": "Заказник Семиз-Бель",
+  "description": null,
+  "image": null,
+  "elevation": null,
+  "sitelinks": 1
+ },
+ "Q6398996": {
+  "labelEn": "Khaidarken Botanical Sanctuary",
+  "labelRu": "Хайдарканский ботанический заказник",
+  "description": "protected area in Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 2
+ },
+ "Q5617312": {
+  "labelEn": "Gulcha Sanctuary",
+  "labelRu": "Гюлчёнский зоологический заказник",
+  "description": "protected area in Osh, Kyrgyzstan",
+  "image": "Photo 5444901982021214852 y.jpg",
+  "elevation": null,
+  "sitelinks": 2
+ },
+ "Q25577941": {
+  "labelEn": null,
+  "labelRu": null,
+  "description": null,
+  "image": null,
+  "elevation": null,
+  "sitelinks": 1
+ },
+ "Q12555944": {
+  "labelEn": "Navekat",
+  "labelRu": "Невакет",
+  "description": "ancient Silk Road city",
+  "image": "Ruins of Nevkat.jpg",
+  "elevation": null,
+  "sitelinks": 9
+ },
+ "Q42191": {
+  "labelEn": "Issyk-Kul",
+  "labelRu": "Иссык-Куль",
+  "description": "lake in Kyrgyzstan",
+  "image": "Issyk Kul.jpg",
+  "elevation": 1606,
+  "sitelinks": 88
+ },
+ "Q4221744": {
+  "labelEn": "Kirov Reservoir",
+  "labelRu": "Кировское водохранилище",
+  "description": "dam in Manas District, Talas Province, Kyrgyz Republic",
+  "image": "Kirow Talsperre 1.jpg",
+  "elevation": null,
+  "sitelinks": 8
+ },
+ "Q16508570": {
+  "labelEn": "Toktogul Reservoir",
+  "labelRu": "Токтогульское водохранилище",
+  "description": null,
+  "image": "Toktogul Lake.jpg",
+  "elevation": null,
+  "sitelinks": 14
+ },
+ "Q4086076": {
+  "labelEn": "Besh-Aral State Nature Reserve",
+  "labelRu": "Беш-Аральский государственный заповедник",
+  "description": "protected area in Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 10
+ },
+ "Q7106560": {
+  "labelEn": "Osh Bazaar",
+  "labelRu": null,
+  "description": "Market in Bishkek, Kyrgyzstan",
+  "image": "Osh bazaar Bishkek.jpg",
+  "elevation": null,
+  "sitelinks": 7
+ },
+ "Q4257124": {
+  "labelEn": "Korzhenevsky Glacier",
+  "labelRu": "Ледник Корженевского",
+  "description": "glacier in Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 6
+ },
+ "Q16670531": {
+  "labelEn": "Lenin glacier",
+  "labelRu": "Ледник Ленина",
+  "description": "glacier in Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 5
+ },
+ "Q750190": {
+  "labelEn": "Sulaiman-Too",
+  "labelRu": "Сулайман-Тоо",
+  "description": "mountain in Osh city, Kyrgyzstan",
+  "image": "Сулайман-Тоо с дрона.jpg",
+  "elevation": 1110,
+  "sitelinks": 46
+ },
+ "Q4065326": {
+  "labelEn": "Andijan Dam",
+  "labelRu": "Андижанская ГЭС",
+  "description": "dam in Uzbekistan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 8
+ },
+ "Q4412283": {
+  "labelEn": "Lednik Severnyy Inyl'chek",
+  "labelRu": "Северный Иныльчек",
+  "description": "mountain glacier in the Tian Shan in Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 5
+ },
+ "Q4534118": {
+  "labelEn": "Engilchek Glacier",
+  "labelRu": "Южный Иныльчек",
+  "description": "glacier in Kyrgyzstan",
+  "image": "South Inylchek Base Camp.jpg",
+  "elevation": null,
+  "sitelinks": 15
+ },
+ "Q4257131": {
+  "labelEn": "Semjonov Glacier",
+  "labelRu": "Ледник Семёнова",
+  "description": "mountain glacier in Kyrgyzstan",
+  "image": "ПресняковМ.А.=Тянь-Шань.ИстокСарыджаза у ледникаСемёнова.2015г.х.,м.50х70.JPG",
+  "elevation": null,
+  "sitelinks": 5
+ },
+ "Q2298945": {
+  "labelEn": "Song Kol Lake",
+  "labelRu": "Сонкёль",
+  "description": "lake in Kyrgyzstan",
+  "image": "Каратал-Жапырыкский государственный заповедник 03.jpg",
+  "elevation": 3016,
+  "sitelinks": 32
+ },
+ "Q20629727": {
+  "labelEn": "Chong-Kemin State Nature Park",
+  "labelRu": "Государственный природный парк “Чон-Кемин”",
+  "description": "national park in Kemin district, Chuy Region, Kyrgyzstan",
+  "image": "Stamps of Kyrgyzstan, 2011-03.jpg",
+  "elevation": null,
+  "sitelinks": 4
+ },
+ "Q40544": {
+  "labelEn": "Ala-Archa National Park",
+  "labelRu": "Национальный парк Ала-Арча",
+  "description": "alpine national park in the Tian Shan mountains of Kyrgyzstan",
+  "image": "Ala Archa 1.JPG",
+  "elevation": null,
+  "sitelinks": 24
+ },
+ "Q12544122": {
+  "labelEn": "Novyy glacier",
+  "labelRu": "Ледник Новый",
+  "description": "Glacier in Kungey Alatau, Kazakhstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 2
+ },
+ "Q12540714": {
+  "labelEn": "Dmitriyev glacier",
+  "labelRu": "Ледник Дмитриева",
+  "description": "Glacier in Trans-Ili Alatau, Kazakhstan",
+  "image": "Dmitriev glacier.jpg",
+  "elevation": null,
+  "sitelinks": 3
+ },
+ "Q12544248": {
+  "labelEn": "Zhangyryk glacier",
+  "labelRu": "Ледник Жангырык",
+  "description": "Glacier in Kazakhstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 2
+ },
+ "Q4446561": {
+  "labelEn": "Surmatash Nature Reserve",
+  "labelRu": "Сурматашский заповедник",
+  "description": "nature reserve in Kadamzhay District, Batken Region, Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 2
+ },
+ "Q25577269": {
+  "labelEn": "Ishen-Bulak Glacier",
+  "labelRu": "Ледник Ишенбулак",
+  "description": null,
+  "image": null,
+  "elevation": null,
+  "sitelinks": 1
+ },
+ "Q12549162": {
+  "labelEn": "Kensay glacier",
+  "labelRu": "Ледник Кенсай",
+  "description": "Glacier in Kungey Alatau, Kazakhstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 2
+ },
+ "Q20629867": {
+  "labelEn": "Intımak, Tüp",
+  "labelRu": "Ынтымак",
+  "description": "place in Issyk-Kul Region, Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 5
+ },
+ "Q4214317": {
+  "labelEn": "Karatal-Japyryk State Nature Reserve",
+  "labelRu": "Каратал-Жапырыкский государственный заповедник",
+  "description": "nature reserve in Kyrgyzstan",
+  "image": "Serenity on Song-Kul. (3968872838).jpg",
+  "elevation": null,
+  "sitelinks": 9
+ },
+ "Q4213565": {
+  "labelEn": "Kara-Buura State Nature Park",
+  "labelRu": "Государственный природный парк «Кара-Буура»",
+  "description": "national park in Kyrgyzstan",
+  "image": "Aytmatov and Manas Peaks at Sunset.jpg",
+  "elevation": null,
+  "sitelinks": 4
+ },
+ "Q7603440": {
+  "labelEn": "Besh-Tash State Nature Park",
+  "labelRu": "Государственный природный парк «Беш-Таш»",
+  "description": "nature park in Talas Region, Kyrgyzstan",
+  "image": "Озеро Бешташ.jpg",
+  "elevation": null,
+  "sitelinks": 8
+ },
+ "Q4342125": {
+  "labelEn": "Padyshata State Nature Reserve",
+  "labelRu": "Падышатинский государственный заповедник",
+  "description": "protected area in Kyrgyzstan",
+  "image": "Родник в Падышатинском заповеднике.jpg",
+  "elevation": null,
+  "sitelinks": 6
+ },
+ "Q97354198": {
+  "labelEn": "Khan-Tengri State Nature Park",
+  "labelRu": "Государственный природный парк «Хан-Тенгри»",
+  "description": "national park in Ak-Su District, Issyk-Kul Region, Kyrgyzstan",
+  "image": "Glacier valley in Khan Tengri Nature Park, Tien Shan.jpg",
+  "elevation": null,
+  "sitelinks": 5
+ },
+ "Q1750354": {
+  "labelEn": "Sarychat-Ertash State Nature Reserve",
+  "labelRu": "Сарычат-Эрташский государственный заповедник",
+  "description": "sanctuary to preserve threatened flora & fauna in Kyrgyzstan",
+  "image": "Tourists travel by horseback in Sarychat-Ertash Nature Reserve.jpg",
+  "elevation": null,
+  "sitelinks": 5
+ },
+ "Q1186384": {
+  "labelEn": "Issyk-Kul State Nature Reserve",
+  "labelRu": "Иссык-Кульский государственный заповедник",
+  "description": "protected area",
+  "image": "Оттук, лебедь на воде (2).jpg",
+  "elevation": null,
+  "sitelinks": 7
+ },
+ "Q126168182": {
+  "labelEn": "Lake Kara-Kamysh",
+  "labelRu": "озеро Кара-Камыш",
+  "description": "Aksy District, Jalal-Abad Region, Kyrgyzstan",
+  "image": "Озеро Кара-Камыш 8.jpg",
+  "elevation": null,
+  "sitelinks": 2
+ },
+ "Q20626985": {
+  "labelEn": "Karakol State Nature Park",
+  "labelRu": "Государственный природный парк «Каракол»",
+  "description": "national park in Ak-Suu District, Issyk-Kul Region, Kyrgyzstan",
+  "image": "Gorge Karakol view.jpg",
+  "elevation": null,
+  "sitelinks": 4
+ },
+ "Q17047950": {
+  "labelEn": "Talas Complex Sanctuary",
+  "labelRu": "Таласский комплексный заказник",
+  "description": "protected area in Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 3
+ },
+ "Q96371678": {
+  "labelEn": "Alatay State Nature Park",
+  "labelRu": "Государственный природный парк Алатай",
+  "description": "nature park in Jalal-Abad Region, Kyrgyzstan",
+  "image": "Н.А.Трошина - Алатай 02.jpg",
+  "elevation": null,
+  "sitelinks": 6
+ },
+ "Q13642455": {
+  "labelEn": "Köl-Suu",
+  "labelRu": "Озеро Кёльсу",
+  "description": "Lake in At-Bashy District, Kyrgyzstan",
+  "image": "Кель-Суу - panoramio (3).jpg",
+  "elevation": 3514,
+  "sitelinks": 10
+ },
+ "Q7132468": {
+  "labelEn": "Papan Reservoir",
+  "labelRu": "Папанское водохранилище",
+  "description": "dam in Nookat District, Osh Province, Kyrgyz Republic",
+  "image": "Papan Reservoir, Osh, Kyrgyzstan.jpg",
+  "elevation": null,
+  "sitelinks": 6
+ },
+ "Q25578781": {
+  "labelEn": "State Nature National Park Kara-Shoro",
+  "labelRu": "Государственный природный парк «Кара-Шоро»",
+  "description": "park in Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 6
+ },
+ "Q25578674": {
+  "labelEn": null,
+  "labelRu": null,
+  "description": null,
+  "image": null,
+  "elevation": null,
+  "sitelinks": 1
+ },
+ "Q4408855": {
+  "labelEn": "Sary-Chelek Nature Reserve",
+  "labelRu": "Сары-Челекский заповедник",
+  "description": "biosphere reserve in Kyrgyzstan",
+  "image": "Sary Chelek Nature Reserve.jpg",
+  "elevation": null,
+  "sitelinks": 12
+ },
+ "Q31454987": {
+  "labelEn": "Sary-Dyobyo sanctuary",
+  "labelRu": "Заказник Сары-Дёбё",
+  "description": "protected area in Kyrgyzstan",
+  "image": null,
+  "elevation": null,
+  "sitelinks": 1
+ },
+ "Q864853": {
+  "labelEn": "Chatyr-Kul",
+  "labelRu": "Чатыр-Куль",
+  "description": "lake in Naryn Region, Kyrgyzstan",
+  "image": "Chatyr kul lake.JPG",
+  "elevation": 3500,
+  "sitelinks": 29
+ }
+}
