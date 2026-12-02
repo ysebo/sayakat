@@ -83,3 +83,8 @@ export function satelliteTile(lat, lon, zoom = 13) {
 
 export const nameInitials = (fullName) =>
   (fullName ?? '').split(' ').filter(Boolean).map((p) => p[0]).slice(0, 2).join('').toUpperCase()
+
+export function poiImage(poi, { width = 800, zoom = 13 } = {}) {
+  if (poi.imageUrl) return { src: poi.imageUrl.replace(/width=\d+/, `width=${width}`), photo: true }
+  return { src: satelliteTile(poi.lat, poi.lon, zoom), photo: false }
+}

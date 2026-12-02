@@ -3,7 +3,7 @@ import { computed, onMounted, ref } from 'vue'
 import { useRoute } from 'vue-router'
 import LeafletMap from '@/components/LeafletMap.vue'
 import { poiApi } from '@/api'
-import { CATEGORIES, category, duration, escapeHtml, satelliteTile, season, som } from '@/utils/format'
+import { CATEGORIES, category, duration, escapeHtml, poiImage, season, som } from '@/utils/format'
 
 const route = useRoute()
 const pois = ref([])
@@ -92,7 +92,8 @@ function onMarker(id) {
           @click="show(p)"
         >
           <div class="h-16 w-16 shrink-0 overflow-hidden rounded-xl bg-stone-200">
-            <img :src="satelliteTile(p.lat, p.lon, 13)" alt="" loading="lazy" class="h-full w-full scale-150 object-cover" />
+            <img :src="poiImage(p, { width: 160 }).src" alt="" loading="lazy"
+                 :class="['h-full w-full object-cover', !poiImage(p).photo && 'scale-150']" />
           </div>
           <div class="min-w-0 flex-1">
             <div class="flex items-center gap-1.5 text-xs text-stone-500">

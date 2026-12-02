@@ -3,7 +3,7 @@ import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 import { useRouter } from 'vue-router'
 import LeafletMap from '@/components/LeafletMap.vue'
 import { poiApi } from '@/api'
-import { INTEREST_OPTIONS, category, duration, satelliteTile, season } from '@/utils/format'
+import { INTEREST_OPTIONS, category, duration, poiImage, season } from '@/utils/format'
 
 const router = useRouter()
 const pois = ref([])
@@ -36,7 +36,12 @@ onMounted(async () => {
 })
 onBeforeUnmount(() => clearInterval(tourTimer))
 
-const featured = computed(() => pois.value.filter((p) => p.category !== 'CITY' && p.popularity >= 5).slice(0, 6))
+const featured = computed(() =>
+  pois.value
+    .filter((p) => p.category !== 'CITY' && p.popularity >= 4)
+    .sort((a, b) => Number(Boolean(b.imageUrl)) - Number(Boolean(a.imageUrl)) || b.popularity - a.popularity)
+    .slice(0, 6),
+)
 const regions = computed(() => new Set(pois.value.map((p) => p.region)).size)
 
 const quick = ref({ days: 5, interests: ['LAKE', 'NATURE'] })
@@ -164,8 +169,9 @@ const constraints = [
         class="group block"
       >
         <div class="relative aspect-[4/3] overflow-hidden rounded-2xl bg-stone-200">
-          <img :src="satelliteTile(poi.lat, poi.lon, 12)" :alt="poi.name" loading="lazy"
-               class="h-full w-full scale-[1.25] object-cover transition duration-700 group-hover:scale-[1.4]" />
+          <img :src="poiImage(poi, { width: 800, zoom: 12 }).src" :alt="poi.name" loading="lazy"
+               :class="['h-full w-full object-cover transition duration-700',
+                        poiImage(poi).photo ? 'group-hover:scale-105' : 'scale-[1.25] group-hover:scale-[1.4]']" />
           <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
           <span class="absolute left-3 top-3 rounded-full bg-white/90 px-2.5 py-1 text-xs font-medium text-ink backdrop-blur">
             {{ category(poi.category).label }}
