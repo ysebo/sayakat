@@ -1,0 +1,41 @@
+scenario,algorithm,hard,medium,soft,feasible,visited,value,travel_min,cost_kgs,late_min,overtime_min,no_lodging,over_budget_kgs,time_ms
+"Bishkek, July, 3 days, intense, lakes",GREEDY,0,288,-1087,true,8,288,1087,12227,0,0,0,0,39
+"Bishkek, July, 3 days, intense, lakes",TF_CH,0,168,-968,true,9,168,968,13173,0,0,0,0,124
+"Bishkek, July, 3 days, intense, lakes",TF_LS_30s,0,290,-868,true,13,290,868,13217,0,0,0,0,30052
+"Bishkek, July, 3 days, intense, lakes",HYBRID_30s,0,294,-1101,true,8,294,1101,12479,0,0,0,0,30038
+"Bishkek, July, 3 days, intense, lakes",HYBRID_30s_STRAIGHT_LINE_PLAN,-536,372,-1383,false,12,372,1383,14477,66,350,1,0,30074
+"Bishkek, July, 5 days, balanced, lakes + nature",GREEDY,0,524,-1353,true,10,524,1353,21398,0,0,0,0,17
+"Bishkek, July, 5 days, balanced, lakes + nature",TF_CH,0,310,-793,true,14,310,793,17065,0,0,0,0,102
+"Bishkek, July, 5 days, balanced, lakes + nature",TF_LS_30s,0,564,-1364,true,11,564,1364,21845,0,0,0,0,30039
+"Bishkek, July, 5 days, balanced, lakes + nature",HYBRID_30s,0,646,-1378,true,13,646,1378,21761,0,0,0,0,30042
+"Bishkek, July, 5 days, balanced, lakes + nature",HYBRID_30s_STRAIGHT_LINE_PLAN,-492,666,-1807,false,12,666,1807,23963,31,461,0,0,30060
+"Bishkek, July, 10 days, balanced, nature + hiking + lakes",GREEDY,0,1030,-2159,true,20,1030,2159,38781,0,0,0,0,9
+"Bishkek, July, 10 days, balanced, nature + hiking + lakes",TF_CH,0,708,-1629,true,25,708,1629,30513,0,0,0,0,58
+"Bishkek, July, 10 days, balanced, nature + hiking + lakes",TF_LS_30s,0,1142,-1899,true,30,1142,1899,35247,0,0,0,0,30036
+"Bishkek, July, 10 days, balanced, nature + hiking + lakes",HYBRID_30s,0,1162,-1982,true,28,1162,1982,38450,0,0,0,0,30032
+"Bishkek, July, 10 days, balanced, nature + hiking + lakes",HYBRID_30s_STRAIGHT_LINE_PLAN,-1029,1264,-2889,false,27,1264,2889,41949,321,708,0,0,30031
+"Bishkek, September, 14 days, balanced, everything",GREEDY,0,1760,-3453,true,28,1760,3453,58229,0,0,0,0,12
+"Bishkek, September, 14 days, balanced, everything",TF_CH,0,1260,-2012,true,26,1260,2012,40713,0,0,0,0,75
+"Bishkek, September, 14 days, balanced, everything",TF_LS_30s,0,2220,-2987,true,40,2220,2987,53980,0,0,0,0,30027
+"Bishkek, September, 14 days, balanced, everything",HYBRID_30s,0,2280,-2738,true,41,2280,2738,51673,0,0,0,0,30040
+"Bishkek, September, 14 days, balanced, everything",HYBRID_30s_STRAIGHT_LINE_PLAN,-1376,2660,-4381,false,40,2660,4381,65754,418,838,1,0,30035
+"Bishkek, January, 5 days, relaxed, history + culture",GREEDY,0,620,-960,true,9,620,960,19128,0,0,0,0,4
+"Bishkek, January, 5 days, relaxed, history + culture",TF_CH,0,478,-649,true,10,478,649,15876,0,0,0,0,28
+"Bishkek, January, 5 days, relaxed, history + culture",TF_LS_30s,0,650,-1010,true,10,650,1010,19525,0,0,0,0,30013
+"Bishkek, January, 5 days, relaxed, history + culture",HYBRID_30s,0,650,-994,true,10,650,994,18725,0,0,0,0,30016
+"Bishkek, January, 5 days, relaxed, history + culture",HYBRID_30s_STRAIGHT_LINE_PLAN,-2,680,-1234,false,10,680,1234,21507,0,2,0,0,30019
+"Bishkek, June, 7 days, low budget",GREEDY,0,778,-1534,true,15,778,1534,27541,0,0,0,0,5
+"Bishkek, June, 7 days, low budget",TF_CH,0,516,-1428,true,16,516,1428,26511,0,0,0,0,39
+"Bishkek, June, 7 days, low budget",TF_LS_30s,0,810,-1601,true,18,810,1601,27634,0,0,0,0,30023
+"Bishkek, June, 7 days, low budget",HYBRID_30s,0,904,-1567,true,20,904,1567,28323,0,0,0,0,30032
+"Bishkek, June, 7 days, low budget",HYBRID_30s_STRAIGHT_LINE_PLAN,-278,952,-2003,false,19,952,2003,30419,47,231,0,0,30027
+"Osh, June, 7 days, intense, history + nature",GREEDY,0,608,-2625,true,10,608,2625,35058,0,0,0,0,7
+"Osh, June, 7 days, intense, history + nature",TF_CH,0,452,-2660,true,15,452,2660,36658,0,0,0,0,44
+"Osh, June, 7 days, intense, history + nature",TF_LS_30s,0,996,-2586,true,23,996,2586,37879,0,0,0,0,30017
+"Osh, June, 7 days, intense, history + nature",HYBRID_30s,0,834,-2583,true,21,834,2583,34887,0,0,0,0,30026
+"Osh, June, 7 days, intense, history + nature",HYBRID_30s_STRAIGHT_LINE_PLAN,-1036,1330,-3461,false,23,1330,3461,44879,207,829,0,0,30023
+"Osh, August, 10 days, relaxed, lakes + hiking",GREEDY,0,424,-1754,true,15,424,1754,36545,0,0,0,0,6
+"Osh, August, 10 days, relaxed, lakes + hiking",TF_CH,0,84,-452,true,2,84,452,17578,0,0,0,0,29
+"Osh, August, 10 days, relaxed, lakes + hiking",TF_LS_30s,0,406,-1475,true,15,406,1475,34201,0,0,0,0,30015
+"Osh, August, 10 days, relaxed, lakes + hiking",HYBRID_30s,0,460,-2033,true,18,460,2033,39682,0,0,0,0,30023
+"Osh, August, 10 days, relaxed, lakes + hiking",HYBRID_30s_STRAIGHT_LINE_PLAN,-1017,794,-3331,false,20,794,3331,47092,129,768,1,0,30025
