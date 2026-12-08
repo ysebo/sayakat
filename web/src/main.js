@@ -29,6 +29,13 @@ const SayakatPreset = definePreset(Aura, {
         },
         primary: { color: '{teal.600}', hoverColor: '{teal.700}', activeColor: '{teal.800}' },
       },
+      dark: {
+        surface: {
+          0: '#ffffff', 50: '#fafaf9', 100: '#f5f5f4', 200: '#e7e5e4', 300: '#d6d3d1', 400: '#a8a29e',
+          500: '#78716c', 600: '#57534e', 700: '#34302d', 800: '#262321', 900: '#161412', 950: '#0f0d0c',
+        },
+        primary: { color: '{teal.400}', hoverColor: '{teal.300}', activeColor: '{teal.200}' },
+      },
     },
   },
 })

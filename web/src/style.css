@@ -10,8 +10,53 @@
   --color-accent-soft: #ccfbf1;
 }
 
+@custom-variant dark (&:where(.app-dark, .app-dark *));
+
 html {
   scroll-behavior: smooth;
+  color-scheme: light;
+}
+
+html.app-dark {
+  color-scheme: dark;
+}
+
+.app-dark {
+  --color-white: #161412;
+  --color-ink: #f5f5f4;
+  --color-paper: #0f0d0c;
+  --color-stone-50: #1b1917;
+  --color-stone-100: #262321;
+  --color-stone-200: #34302d;
+  --color-stone-300: #4a4541;
+  --color-stone-400: #78716c;
+  --color-stone-500: #a8a29e;
+  --color-stone-600: #c4bfba;
+  --color-stone-700: #d6d3d1;
+  --color-stone-800: #e7e5e4;
+  --color-stone-900: #f5f5f4;
+  --color-stone-950: #fafaf9;
+  --color-teal-50: #0d2c2a;
+  --color-teal-700: #5eead4;
+  --color-amber-50: #33210a;
+  --color-amber-700: #fcd34d;
+  --color-rose-50: #3a0d17;
+  --color-rose-600: #fb7185;
+  --color-rose-700: #fda4af;
+  --color-sky-50: #0b2536;
+  --color-sky-700: #7dd3fc;
+}
+
+.app-dark .keep-light {
+  --color-white: #fff;
+  --color-ink: #0c0a09;
+  --color-paper: #fafaf9;
+  --color-stone-200: #e7e5e4;
+  --color-stone-300: #d6d3d1;
+  --color-stone-400: #a8a29e;
+  --color-stone-500: #78716c;
+  --color-stone-800: #292524;
+  --color-teal-700: #0f766e;
 }
 
 body {
@@ -78,7 +123,27 @@ h1, h2, h3 {
 
 .leaflet-container {
   font-family: var(--font-sans);
-  background: #e7e5e4;
+  background: var(--color-stone-200);
+}
+.app-dark .leaflet-popup-content-wrapper,
+.app-dark .leaflet-popup-tip,
+.app-dark .leaflet-bar a,
+.app-dark .leaflet-control-layers {
+  background: #1c1917;
+  color: #e7e5e4;
+}
+.app-dark .leaflet-bar a:hover {
+  background: #292524;
+}
+.app-dark .leaflet-control-layers-toggle {
+  filter: invert(1);
+}
+.app-dark .leaflet-control-attribution {
+  background: rgb(15 13 12 / 0.75);
+  color: #a8a29e;
+}
+.app-dark .leaflet-control-attribution a {
+  color: #d6d3d1;
 }
 .leaflet-popup-content-wrapper {
   border-radius: 12px;
@@ -94,7 +159,7 @@ h1, h2, h3 {
   border-radius: 10px !important;
 }
 .leaflet-bar {
-  border: 1px solid #e7e5e4 !important;
+  border: 1px solid var(--color-stone-200) !important;
   box-shadow: 0 1px 3px rgb(0 0 0 / 0.08) !important;
   border-radius: 10px !important;
   overflow: hidden;
