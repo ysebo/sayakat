@@ -1,22 +1,28 @@
 # OSRM travel-time matrix
 
 The planner needs real driving times, not straight-line distance: in the mountains a 40 km
-straight line can be a 3-hour drive over a pass.
+straight line can be an 8-hour drive around a ridge (see [routing comparison](../../docs/evaluation/routing-comparison.md)).
 
 ## Setup
 
 ```bash
-./infra/osrm/prepare.sh
-docker compose --profile osrm up -d osrm
+./infra/osrm/prepare.sh                    # downloads the Geofabrik extract (~75 MB) and builds the road graph
+docker compose --profile osrm up -d osrm   # http://localhost:5000
 ```
 
-Then run the API with `sayakat.routing.provider=osrm` and rebuild the matrix:
+Image: `ghcr.io/project-osrm/osrm-backend:v5.27.1` (the project no longer publishes to Docker Hub).
+Preprocessing the Kyrgyzstan extract takes about two minutes and ~650 MB of RAM.
+The script works from Git Bash on Windows (`MSYS_NO_PATHCONV` keeps the volume path intact).
 
-```
-POST /api/admin/matrix/rebuild     (ADMIN token)
+Run the API with OSRM routing:
+
+```bash
+ROUTING_PROVIDER=osrm mvn spring-boot:run
 ```
 
-The matrix is stored in table `travel_leg` and loaded by the planner; OSRM is not called during solving.
+On a fresh database the dev seeder builds the matrix automatically; otherwise rebuild it with
+`POST /api/admin/matrix/rebuild` (admin token). The matrix (≈ 70 000 legs for 93 places and 171 lodgings,
+about 15 s) is stored in table `travel_leg`; OSRM is not called while solving.
 
 ## Known limitation (mention in the thesis)
 
