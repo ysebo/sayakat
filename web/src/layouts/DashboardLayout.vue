@@ -3,6 +3,7 @@ import { computed, ref } from 'vue'
 import { useRouter } from 'vue-router'
 import { useAuthStore } from '@/stores/auth'
 import { nameInitials } from '@/utils/format'
+import ThemeToggle from '@/components/ThemeToggle.vue'
 
 const auth = useAuthStore()
 const router = useRouter()
@@ -69,6 +70,7 @@ function logout() {
           <p class="truncate text-sm font-medium">{{ auth.user?.fullName }}</p>
           <p class="truncate text-xs text-stone-500">{{ auth.user?.email }}</p>
         </div>
+        <ThemeToggle />
         <button class="text-stone-400 transition hover:text-ink" aria-label="Sign out" v-tooltip.top="'Sign out'" @click="logout">
           <i class="pi pi-sign-out" />
         </button>

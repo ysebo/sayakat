@@ -3,6 +3,7 @@ import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { useAuthStore } from '@/stores/auth'
 import { nameInitials } from '@/utils/format'
+import ThemeToggle from '@/components/ThemeToggle.vue'
 
 const auth = useAuthStore()
 const route = useRoute()
@@ -45,7 +46,7 @@ function logout() {
       :class="[
         'inset-x-0 top-0 z-[1000] transition-all duration-300',
         route.name === 'home' ? 'fixed' : 'sticky',
-        onHero ? 'bg-gradient-to-b from-black/55 to-transparent text-white' : 'border-b border-stone-200/80 bg-white/80 text-ink backdrop-blur-xl',
+        onHero ? 'keep-light bg-gradient-to-b from-black/55 to-transparent text-white' : 'border-b border-stone-200/80 bg-white/80 text-ink backdrop-blur-xl',
       ]"
     >
       <nav class="mx-auto flex h-16 max-w-7xl items-center justify-between gap-6 px-4 sm:px-6">
@@ -70,6 +71,7 @@ function logout() {
         </div>
 
         <div class="hidden items-center gap-2 md:flex">
+          <ThemeToggle :on-dark="onHero" />
           <template v-if="auth.isAuthenticated">
             <span
               :class="['flex h-8 w-8 items-center justify-center rounded-full text-xs font-semibold',
@@ -100,6 +102,7 @@ function logout() {
           </template>
         </div>
 
+        <ThemeToggle :on-dark="onHero" class="ml-auto md:hidden" />
         <button class="md:hidden" aria-label="Menu" @click="menuOpen = !menuOpen">
           <i :class="['pi text-lg', menuOpen ? 'pi-times' : 'pi-bars']" />
         </button>
