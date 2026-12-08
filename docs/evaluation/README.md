@@ -50,10 +50,25 @@ Full numbers and charts: [results.md](results.md).
 6. **Time limit.** For up to 100 POIs the best solution is found within 4 s; only 200-POI instances benefit
    from more than 10 s. The production limit of 20 s with 5 s unimproved termination is a reasonable trade-off.
 
+## Real dataset with road travel times
+
+Eight realistic tourist scenarios on the curated dataset (93 attractions, 171 lodgings) with the OSRM matrix —
+details in [real-results.md](real-results.md), road-time analysis in [routing-comparison.md](routing-comparison.md).
+
+7. **The hybrid wins on real data too.** It beats greedy in all 8 scenarios (+2 % to +37 %, larger gains on
+   longer trips) and every itinerary is feasible. It is not always the single best: in one scenario
+   (Osh, 7 days) plain local search found a better route (996 vs 834), while in another (Osh, 10 days, relaxed)
+   plain local search fell below greedy — the hybrid is the robust choice, not the optimal one.
+8. **Straight-line planning fails on real roads.** The same hybrid planner run on the straight-line matrix
+   produced itineraries that violate hard constraints in all 8 scenarios once replayed on OSRM times:
+   up to 7 hours of lateness and 14 hours of overtime over a trip. A routing engine is therefore a requirement
+   for the planner, not an optional improvement.
+
 ## Threats to validity
 
-- Instances are synthetic and use straight-line travel estimates; real road times (OSRM) change absolute
-  numbers but not the comparison, since all algorithms share the same matrix.
+- The synthetic instances use straight-line travel estimates; the real-dataset experiment uses OSRM times
+  with a single calibration factor (1.25) that is not validated against actual trip durations.
+- The real dataset was curated semi-automatically; facts like opening hours and seasons are partly estimates.
 - Five seeds per size is enough to show the trend, not for statistical significance tests.
 - Timefold default settings (Late Acceptance, default move selectors) were used without tuning.
 
@@ -63,6 +78,9 @@ Full numbers and charts: [results.md](results.md).
 cd api
 mvn -Pexperiments test -Dexp.sizes=20,50,100,200 -Dexp.seeds=5 -Dexp.limits=10,30
 node ../docs/evaluation/build-report.mjs
+
+mvn -Pexperiments test -Dtest=RealDatasetExperimentTest   # needs OSRM on localhost:5000
+node ../docs/evaluation/build-real-report.mjs
 ```
 
 The generated tables and charts are in [results.md](results.md).
