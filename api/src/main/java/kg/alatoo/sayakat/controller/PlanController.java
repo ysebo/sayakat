@@ -18,6 +18,7 @@ import lombok.RequiredArgsConstructor;
 
 import kg.alatoo.sayakat.dto.request.PlanRequest;
 import kg.alatoo.sayakat.dto.response.PlanResponse;
+import kg.alatoo.sayakat.dto.response.RouteResponse;
 import kg.alatoo.sayakat.dto.response.ServiceResponse;
 import kg.alatoo.sayakat.entity.enums.ServiceType;
 import kg.alatoo.sayakat.security.AuthUser;
@@ -52,5 +53,10 @@ public class PlanController {
                                                 @RequestParam(required = false) ServiceType type,
                                                 @RequestParam(defaultValue = "20") double radiusKm) {
         return planService.servicesForDay(user.id(), id, dayIndex, type, radiusKm);
+    }
+
+    @GetMapping("/{id}/route")
+    public RouteResponse route(@AuthenticationPrincipal AuthUser user, @PathVariable Long id) {
+        return planService.route(user.id(), id);
     }
 }

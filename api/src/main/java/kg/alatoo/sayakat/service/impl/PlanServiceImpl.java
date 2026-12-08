@@ -17,9 +17,14 @@ import ai.timefold.solver.core.api.solver.SolverManager;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 
+import kg.alatoo.sayakat.client.OsrmClient;
+import kg.alatoo.sayakat.client.OsrmClient.RoadRoute;
 import kg.alatoo.sayakat.config.properties.PlannerProperties;
+import kg.alatoo.sayakat.config.properties.RoutingProperties;
 import kg.alatoo.sayakat.dto.request.PlanRequest;
+import kg.alatoo.sayakat.dto.response.DayRouteResponse;
 import kg.alatoo.sayakat.dto.response.PlanResponse;
+import kg.alatoo.sayakat.dto.response.RouteResponse;
 import kg.alatoo.sayakat.dto.response.ServiceResponse;
 import kg.alatoo.sayakat.entity.Poi;
 import kg.alatoo.sayakat.entity.ServiceOffering;
@@ -62,6 +67,8 @@ public class PlanServiceImpl implements PlanService {
     private final SolverManager<TripSolution, Long> solverManager;
     private final SolutionManager<TripSolution, HardMediumSoftScore> solutionManager;
     private final PlannerProperties properties;
+    private final RoutingProperties routingProperties;
+    private final OsrmClient osrmClient;
 
     @Override
     public Long create(Long userId, PlanRequest request) {
@@ -120,6 +127,55 @@ public class PlanServiceImpl implements PlanService {
                     type == null ? null : type.name()).forEach(s -> unique.putIfAbsent(s.getId(), s));
         }
         return unique.values().stream().map(ServiceResponse::of).toList();
+    }
+
+    @Override
+    @Transactional(readOnly = true)
+    public RouteResponse route(Long userId, Long planId) {
+        TripPlan plan = owned(userId, planId);
+        List<TripPlanDay> days = plan.getItinerary();
+        GeoPoint start = Geo.toGeoPoint(plan.getStartPoi().getLocation());
+        GeoPoint end = Geo.toGeoPoint(plan.getEndPoi().getLocation());
+        List<DayRouteResponse> result = new ArrayList<>(days.size());
+        for (int d = 0; d < days.size(); d++) {
+            List<GeoPoint> waypoints = new ArrayList<>();
+            waypoints.add(d == 0 ? start : nightLocation(days, d - 1, start));
+            days.get(d).getStops().forEach(s -> waypoints.add(Geo.toGeoPoint(s.getPoi().getLocation())));
+            waypoints.add(d == days.size() - 1 ? end : nightLocation(days, d, start));
+            result.add(dayRoute(d, waypoints));
+        }
+        return new RouteResponse(planId, result);
+    }
+
+    private DayRouteResponse dayRoute(int dayIndex, List<GeoPoint> waypoints) {
+        boolean moves = waypoints.stream().distinct().count() > 1;
+        if (moves && routingProperties.useOsrm()) {
+            try {
+                RoadRoute road = osrmClient.route(waypoints);
+                return new DayRouteResponse(dayIndex, true, toLatLon(road.points()), road.distanceM(), road.durationS());
+            } catch (RuntimeException e) {
+                log.warn("OSRM route for day {} failed, drawing straight lines: {}", dayIndex, e.getMessage());
+            }
+        }
+        return new DayRouteResponse(dayIndex, false, toLatLon(waypoints), null, null);
+    }
+
+    private static GeoPoint nightLocation(List<TripPlanDay> days, int dayIndex, GeoPoint start) {
+        TripPlanDay day = days.get(dayIndex);
+        if (day.getLodgingService() != null && day.getLodgingService().getLocation() != null) {
+            return Geo.toGeoPoint(day.getLodgingService().getLocation());
+        }
+        if (Lodging.CAMP_NAME.equals(day.getLodgingName()) && !day.getStops().isEmpty()) {
+            return Geo.toGeoPoint(day.getStops().get(day.getStops().size() - 1).getPoi().getLocation());
+        }
+        if (day.getStops().isEmpty()) {
+            return dayIndex > 0 ? nightLocation(days, dayIndex - 1, start) : start;
+        }
+        return start;
+    }
+
+    private static List<double[]> toLatLon(List<GeoPoint> points) {
+        return points.stream().map(p -> new double[] {p.lat(), p.lon()}).toList();
     }
 
     private TripPlan createPlan(Long userId, PlanRequest request) {
