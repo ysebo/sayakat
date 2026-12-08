@@ -37,10 +37,43 @@ public class OsrmClient {
     record TableResponse(String code, Double[][] durations, Double[][] distances) {
     }
 
-    public Double[][][] table(List<GeoPoint> points) {
-        String coordinates = points.stream()
+    @JsonIgnoreProperties(ignoreUnknown = true)
+    record RouteResponse(String code, List<Route> routes) {
+    }
+
+    @JsonIgnoreProperties(ignoreUnknown = true)
+    record Route(double distance, double duration, Geometry geometry) {
+    }
+
+    @JsonIgnoreProperties(ignoreUnknown = true)
+    record Geometry(List<double[]> coordinates) {
+    }
+
+    public record RoadRoute(List<GeoPoint> points, int distanceM, int durationS) {
+    }
+
+    public RoadRoute route(List<GeoPoint> waypoints) {
+        RouteResponse response = client().get()
+                .uri("/route/v1/driving/{coords}?overview=full&geometries=geojson", coordinates(waypoints))
+                .retrieve()
+                .body(RouteResponse.class);
+        if (response == null || !"Ok".equals(response.code()) || response.routes().isEmpty()) {
+            throw new IllegalStateException("OSRM route request failed: " + (response == null ? "empty" : response.code()));
+        }
+        Route route = response.routes().get(0);
+        List<GeoPoint> points = route.geometry().coordinates().stream().map(c -> new GeoPoint(c[1], c[0])).toList();
+        return new RoadRoute(points, (int) Math.round(route.distance()),
+                (int) Math.round(route.duration() * properties.osrmDurationFactor()));
+    }
+
+    private static String coordinates(List<GeoPoint> points) {
+        return points.stream()
                 .map(p -> String.format(Locale.ROOT, "%.6f,%.6f", p.lon(), p.lat()))
                 .collect(Collectors.joining(";"));
+    }
+
+    public Double[][][] table(List<GeoPoint> points) {
+        String coordinates = coordinates(points);
         TableResponse response = client().get()
                 .uri("/table/v1/driving/{coords}?annotations=duration,distance", coordinates)
                 .retrieve()
