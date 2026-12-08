@@ -1,6 +1,7 @@
 <script setup>
 import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import L from 'leaflet'
+import { useThemeStore } from '@/stores/theme'
 
 const props = defineProps({
   markers: { type: Array, default: () => [] },
@@ -15,23 +16,28 @@ const props = defineProps({
 })
 const emit = defineEmits(['marker-click', 'map-click'])
 
+const theme = useThemeStore()
 const el = ref(null)
 let map
 let layer
+let mapLayer
+let control
 
 const escape = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`)
 
+const canvas = (shade) =>
+  L.layerGroup([
+    L.tileLayer(`https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_${shade}_Gray_Base/MapServer/tile/{z}/{y}/{x}`, {
+      maxZoom: 16,
+      attribution: 'Tiles &copy; Esri — Esri, HERE, Garmin, &copy; OpenStreetMap contributors',
+    }),
+    L.tileLayer(`https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_${shade}_Gray_Reference/MapServer/tile/{z}/{y}/{x}`, {
+      maxZoom: 16,
+    }),
+  ])
+
 const BASEMAPS = {
-  light: () =>
-    L.layerGroup([
-      L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
-        maxZoom: 16,
-        attribution: 'Tiles &copy; Esri — Esri, HERE, Garmin, &copy; OpenStreetMap contributors',
-      }),
-      L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}', {
-        maxZoom: 16,
-      }),
-    ]),
+  light: () => canvas(theme.isDark ? 'Dark' : 'Light'),
   satellite: () =>
     L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
       maxZoom: 18,
@@ -56,7 +62,7 @@ function render() {
   const bounds = []
   for (const line of props.polylines) {
     if (line.points.length < 2) continue
-    L.polyline(line.points, { color: '#ffffff', weight: 7, opacity: 0.9 }).addTo(layer)
+    L.polyline(line.points, { color: theme.isDark ? '#0f0d0c' : '#ffffff', weight: 7, opacity: 0.9 }).addTo(layer)
     L.polyline(line.points, {
       color: line.color,
       weight: 3.5,
@@ -87,10 +93,13 @@ onMounted(() => {
     doubleClickZoom: props.interactive,
     attributionControl: true,
   }).setView(props.center, props.zoom)
-  const layers = { Map: BASEMAPS.light(), Satellite: BASEMAPS.satellite(), Terrain: BASEMAPS.terrain() }
+  mapLayer = BASEMAPS.light()
+  const layers = { Map: mapLayer, Satellite: BASEMAPS.satellite(), Terrain: BASEMAPS.terrain() }
   const initial = { light: 'Map', satellite: 'Satellite', terrain: 'Terrain' }[props.basemap] ?? 'Map'
   layers[initial].addTo(map)
-  if (props.interactive && props.showLayers) L.control.layers(layers, null, { position: 'topright' }).addTo(map)
+  if (props.interactive && props.showLayers) {
+    control = L.control.layers(layers, null, { position: 'topright' }).addTo(map)
+  }
   layer = L.layerGroup().addTo(map)
   map.on('click', (e) => emit('map-click', { lat: e.latlng.lat, lon: e.latlng.lng }))
   render()
@@ -100,6 +109,24 @@ onMounted(() => {
 onBeforeUnmount(() => map?.remove())
 
 watch(() => [props.markers, props.polylines], render, { deep: true })
+watch(
+  () => theme.isDark,
+  () => {
+    if (!map || !mapLayer) return
+    const next = BASEMAPS.light()
+    if (map.hasLayer(mapLayer)) {
+      map.removeLayer(mapLayer)
+      next.addTo(map)
+      next.bringToBack?.()
+    }
+    if (control) {
+      control.removeLayer(mapLayer)
+      control.addBaseLayer(next, 'Map')
+    }
+    mapLayer = next
+    render()
+  },
+)
 watch(
   () => props.focus,
   (f) => f && map?.flyTo([f.lat, f.lon], f.zoom ?? 11, { duration: f.duration ?? 0.8 }),

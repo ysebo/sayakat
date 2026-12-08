@@ -20,7 +20,7 @@ const tiles = [
         <slot />
       </div>
     </div>
-    <div class="relative hidden overflow-hidden bg-ink lg:block">
+    <div class="keep-light relative hidden overflow-hidden bg-ink lg:block">
       <div class="grid h-full grid-cols-2 grid-rows-2 gap-1 opacity-90">
         <img v-for="t in tiles" :key="t.join()" :src="satelliteTile(...t)" alt="" class="h-full w-full object-cover" />
       </div>

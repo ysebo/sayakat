@@ -67,7 +67,7 @@ const constraints = [
 </script>
 
 <template>
-  <section class="grain relative isolate h-[100svh] min-h-[640px] overflow-hidden bg-ink text-white">
+  <section class="keep-light grain relative isolate h-[100svh] min-h-[640px] overflow-hidden bg-ink text-white">
     <div class="absolute inset-0 -z-20 scale-105 [&_.leaflet-container]:!bg-ink">
       <LeafletMap ref="heroMap" basemap="satellite" :interactive="false" :fit-to-content="false"
                   :center="[TOUR[0].lat, TOUR[0].lon]" :zoom="TOUR[0].zoom" />
@@ -191,7 +191,7 @@ const constraints = [
     </div>
   </section>
 
-  <section class="bg-ink text-white">
+  <section class="keep-light bg-ink text-white">
     <div class="mx-auto grid max-w-7xl gap-12 px-4 py-24 sm:px-6 lg:grid-cols-2">
       <div v-reveal>
         <p class="text-sm font-medium text-teal-300">Under the hood</p>
