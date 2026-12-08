@@ -18,13 +18,27 @@ const elapsed = ref(0)
 let timer = null
 let clock = null
 
+const roads = ref({})
+
 async function load() {
   try {
     plan.value = await planApi.get(props.id)
     if (plan.value.status === 'SOLVING') timer = setTimeout(load, 1500)
-    else clearInterval(clock)
+    else {
+      clearInterval(clock)
+      if (plan.value.status === 'SOLVED') loadRoads()
+    }
   } catch (e) {
     error.value = errorMessage(e)
+  }
+}
+
+async function loadRoads() {
+  try {
+    const route = await planApi.route(props.id)
+    roads.value = Object.fromEntries(route.days.filter((d) => d.byRoad).map((d) => [d.dayIndex, d]))
+  } catch {
+    roads.value = {}
   }
 }
 watch(
@@ -33,6 +47,7 @@ watch(
     clearTimeout(timer)
     clearInterval(clock)
     plan.value = null
+    roads.value = {}
     elapsed.value = 0
     clock = setInterval(() => elapsed.value++, 1000)
     load()
@@ -68,8 +83,10 @@ const shownDays = computed(() =>
 
 const polylines = computed(() =>
   shownDays.value.map((day) => ({
-    points: [dayStart(day.dayIndex), ...day.stops.map((s) => [s.lat, s.lon]), dayEnd(day)],
+    points: roads.value[day.dayIndex]?.points
+      ?? [dayStart(day.dayIndex), ...day.stops.map((s) => [s.lat, s.lon]), dayEnd(day)],
     color: dayColor(day.dayIndex),
+    dashed: !roads.value[day.dayIndex],
   })),
 )
 

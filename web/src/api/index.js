@@ -22,6 +22,7 @@ export const planApi = {
   mine: () => data(http.get('/plans')),
   servicesForDay: (id, day, type) =>
     data(http.get(`/plans/${id}/days/${day}/services`, { params: { type, radiusKm: 30 } })),
+  route: (id) => data(http.get(`/plans/${id}/route`)),
 }
 
 export const serviceApi = {
